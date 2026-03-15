@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>waypoint_navigation_core</name>
+  <version>1.0.0</version>
+  <description>
+    Core algorithms for path smoothing, trajectory generation, and trajectory
+    tracking control of a differential-drive robot.  Platform-independent —
+    no ROS2 dependencies.
+  </description>
+  <maintainer email="student@example.com">Student</maintainer>
+  <license>MIT</license>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

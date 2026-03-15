@@ -1,0 +1,40 @@
+trajectory_tracker_node:
+  ros__parameters:
+    # Waypoints: flat list of x,y pairs
+    waypoints: [
+      0.0, 0.0,
+      1.0, 0.3,
+      2.2, 1.1,
+      3.0, 1.8,
+      3.6, 1.0,
+      4.4, 0.2,
+      5.0, -0.8,
+      6.0, -0.3,
+      7.2, 0.6,
+    ]
+
+    # Trajectory generation
+    max_speed: 0.22        # TurtleBot3 Burger max: 0.22 m/s
+    max_accel: 0.5
+    max_omega: 2.0         # TurtleBot3 Burger max: 2.84 rad/s
+    tension: 0.15
+    dt: 0.05
+    profile: "trapezoidal"
+
+    # Controller gains
+    kx: 1.8
+    ky: 4.0
+    ktheta: 2.5
+    max_linear_speed: 0.22
+    max_angular_speed: 2.84
+
+    # Control loop
+    control_rate: 50.0      # Hz
+    goal_tolerance: 0.08    # metres
+
+    # Obstacle avoidance
+    enable_obstacle_avoidance: false
+    obstacles: [
+      3.2, 1.0, 0.40,
+      5.2, -0.25, 0.35,
+    ]  # flat list: x1,y1,r1, x2,y2,r2, ...
